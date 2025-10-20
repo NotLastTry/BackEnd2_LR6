@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\functions.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:functions.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\helpers.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:helpers.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\storage.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:storage.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\money.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:money.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\formatting.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:formatting.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\randoms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:randoms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\calculations.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:calculations.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{56EA7FC2-CF98-485B-BFED-0D7676648C20}|BackEnd_Nagornov_A.V._LR6.pyproj|solutionrelative:main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "functions.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\functions.py",
+              "RelativeDocumentMoniker": "functions.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\functions.py",
+              "RelativeToolTip": "functions.py",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAUwG4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:07:53.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "helpers.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\helpers.py",
+              "RelativeDocumentMoniker": "helpers.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\helpers.py",
+              "RelativeToolTip": "helpers.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:06:47.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "storage.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\storage.py",
+              "RelativeDocumentMoniker": "storage.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\storage.py",
+              "RelativeToolTip": "storage.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:06:14.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "models.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\models.py",
+              "RelativeDocumentMoniker": "models.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\models.py",
+              "RelativeToolTip": "models.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:05:21.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "money.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\money.py",
+              "RelativeDocumentMoniker": "money.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\money.py",
+              "RelativeToolTip": "money.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:04:47.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "formatting.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\formatting.py",
+              "RelativeDocumentMoniker": "formatting.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\formatting.py",
+              "RelativeToolTip": "formatting.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:04:00.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "randoms.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\randoms.py",
+              "RelativeDocumentMoniker": "randoms.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\randoms.py",
+              "RelativeToolTip": "randoms.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:02:54.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "calculations.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\calculations.py",
+              "RelativeDocumentMoniker": "calculations.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\calculations.py",
+              "RelativeToolTip": "calculations.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T11:02:20.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\main.py",
+              "RelativeDocumentMoniker": "main.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\6\\BackEnd_Nagornov_A.V._LR6\\main.py",
+              "RelativeToolTip": "main.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-20T09:50:39.083Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
